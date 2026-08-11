@@ -1,0 +1,53 @@
+[project]
+name = "dbsnapshot"
+version = "0.2.0"
+description = "Oracle Schema Snapshot & Diff Tool - Oracle 数据库结构快照与差异同步工具"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "oracledb>=2.5",
+    "typer>=0.12",
+    "sqlparse>=0.5",
+    "deepdiff>=8.0",
+    "cryptography>=43.0",
+    "pyqt6>=6.11.0",
+    "openpyxl>=3.1.5",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.0",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+dbsnapshot = "dbsnapshot.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dbsnapshot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.uv]
+# 使用清华镜像源加速依赖下载
+[[tool.uv.index]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# B008: typer.Option/Argument 作为默认值是官方惯用写法
+# DTZ005: 本地时间戳即可，无需时区
+# BLE001: QThread.run 内需捕获全部异常转为界面提示
+ignore = ["B008", "DTZ005", "BLE001"]

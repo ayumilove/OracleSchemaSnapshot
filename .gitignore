@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# 构建产物
+build/
+dist/
+*.spec
+
+# 虚拟环境
+.venv/
+
+# 工具产物与运行时输出
+snapshots/
+output/
+*.snapshot
+*.key
+*.xlsx
+~$*
+
+# IDE
+.idea/
+.vscode/
