@@ -3,8 +3,8 @@
 > Oracle 数据库结构快照与差异同步工具：采集 Schema 结构、离线对比差异、生成可审计的升级 SQL。
 
 [![CI](https://github.com/ayumilove/OracleSchemaSnapshot/actions/workflows/ci.yml/badge.svg)](https://github.com/ayumilove/OracleSchemaSnapshot/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/ayumilove/OracleSchemaSnapshot)](https://github.com/ayumilove/OracleSchemaSnapshot/releases)
-[![License](https://img.shields.io/github/license/ayumilove/OracleSchemaSnapshot)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/ayumilove/OracleSchemaSnapshot?cacheSeconds=300)](https://github.com/ayumilove/OracleSchemaSnapshot/releases)
+[![License](https://img.shields.io/github/license/ayumilove/OracleSchemaSnapshot?cacheSeconds=300)](LICENSE)
 
 ## 解决什么问题
 
